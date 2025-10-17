@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Steamed Rice",
+    "category": "Rice",
+    "price": 2.5,
+    "image": "https://example.com/images/rice1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Chicken Curry",
+    "category": "Curry",
+    "price": 5.0,
+    "image": "https://example.com/images/curry1.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Puff Snack",
+    "category": "Snack",
+    "price": 1.5,
+    "image": "https://example.com/images/snack1.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Chocolate Dessert",
+    "category": "Dessert",
+    "price": 3.0,
+    "image": "https://example.com/images/dessert1.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Iced Coffee",
+    "category": "Cold",
+    "price": 2.0,
+    "image": "https://example.com/images/cold1.jpg"
+  }
+]
